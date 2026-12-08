@@ -1,11 +1,12 @@
 name: hola mundo
 
 on:
-  schedule:
-    - cron: "*/1 * * * *" 
-  push:    
-    branches:
-      - main
+  workflow_dispatch: 
+#  schedule:
+#    - cron: "*/1 * * * *" 
+#  push:    
+#    branches:
+#      - main
 
 jobs:
   saludar:

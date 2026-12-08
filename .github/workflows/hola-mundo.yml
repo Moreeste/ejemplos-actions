@@ -1,7 +1,9 @@
 name: hola mundo
 
 on:
-  push:
+  schedule:
+    - cron: "*/1 * * * *" 
+  push:    
     branches:
       - main
 

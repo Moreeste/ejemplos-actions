@@ -11,4 +11,4 @@ jobs:
         run: | 
           echo "Mensaje normal"
           echo "::warning::Mensaje de advertencia"
-          echo "::error::"Mensaje de error!
+          echo "::error::"Mensaje de error"
